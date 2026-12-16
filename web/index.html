@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Peak Day Survival</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+  <div id="stats">
+    <div class="row"><span class="ic">☕</span><div class="bar"><div id="hp"></div></div></div>
+    <div class="row"><span class="ic">🎞️</span><span id="ammo">20</span><span id="veh" class="pill"></span></div>
+    <div id="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+    <div id="starLbl">bronca del supervisor</div>
+  </div>
+  <div id="obj"><div id="mTitle"></div><div id="mObj"></div><div id="timer"></div></div>
+  <canvas id="mini" width="150" height="120"></canvas>
+  <div id="comp"><div id="arrow">➤</div><div id="dist"></div></div>
+  <button id="btnPause" class="round">⏸</button>
+  <div id="joy"><div id="knob"></div></div>
+  <div id="btns">
+    <button id="bCar" class="act small">🚜<small>Subir</small></button>
+    <button id="bJump" class="act small">⤒<small>Saltar</small></button>
+    <button id="bShoot" class="act big">🎯<small>Cinta</small></button>
+  </div>
+  <div id="pop"></div><div id="toast"></div><div id="flash"></div>
+</div>
+<div id="dialog"><div id="dName"></div><div id="dText"></div><div class="small">toca para seguir ▸</div></div>
+<div id="title" class="screen on">
+  <div class="logo"><h1>Peak Day<br>Survival</h1><h2>Turno de noche en MegaBox</h2></div>
+  <p>Son las 3:00. Mañana es Peak Day y el malvado <b>Don Plazos</b> quiere que el turno de noche no acabe nunca. Roba carretillas, esquiva robots y pega a los guardias con tu <b>pistola de cinta</b>.</p>
+  <div class="row2"><button id="btnPlay" class="btn">▶ Nueva partida</button><button id="btnCont" class="btn alt">⏩ Continuar</button></div>
+  <p class="small keys">Móvil: joystick a la izquierda, arrastra a la derecha para mirar. Teclado: WASD · ratón para mirar · F disparar · Espacio saltar · E subir/bajar · P pausa</p>
+  <p class="small">Juego de humor. Todo es ficticio: almacén, marca y personajes. Ninguna cinta adhesiva real fue desperdiciada.</p>
+</div>
+<div id="pause" class="screen"><h2>Pausa</h2><button id="btnResume" class="btn">▶ Seguir</button><button id="btnMute" class="btn alt">🔊 Sonido</button><button id="btnQuit" class="btn alt">Menú</button></div>
+<div id="busted" class="screen"><h1 class="red">¡TE HAN PILLADO!</h1><p id="bustTxt"></p><button id="btnRetry" class="btn">☕ Volver a la cantina</button></div>
+<div id="end" class="screen"><h1>¡Turno salvado!</h1><p>Don Plazos acabó envuelto en cinta como un paquete urgente. Peak Day será un día normal y todo el turno de noche se va a casa a desayunar churros.</p><p class="small">Puedes seguir explorando MegaBox en modo libre.</p><button id="btnFree" class="btn">🚜 Modo libre</button></div>
+<script type="module" src="game.js"></script>
+</body></html>
